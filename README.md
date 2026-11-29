@@ -32,3 +32,6 @@ This demo models several critical functional requirements and edge cases from th
 
 ## ⚠️ Disclaimer
 This is a **frontend prototype** intended for demonstration purposes. All data (user profiles, vault balances, transaction logs) is mocked. No real financial transactions, API calls, or database connections are made in this repository.
+
+<img width="1892" height="967" alt="image" src="https://github.com/user-attachments/assets/460504bb-28a0-435e-8c16-8b30e852b5ad" />
+
